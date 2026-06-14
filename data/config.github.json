@@ -1,10 +1,10 @@
 {
   "version": "1.0",
   "ai": {
-    "provider": "deepseek",
-    "model": "deepseek-chat",
-    "api_key_env": "DEEPSEEK_API_KEY",
-    "base_url": "https://api.deepseek.com/v1",
+    "provider": "openai",
+    "model": "deepseek-v4-flash",
+    "api_key_env": "OPENCODE_GO_API_KEY",
+    "base_url": "https://opencode.ai/zen/go/v1",
     "temperature": 0.3,
     "max_tokens": 4096,
     "throttle_sec": 0,
