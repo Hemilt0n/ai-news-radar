@@ -31,6 +31,8 @@ jobs:
 
       - name: Run Horizon
         env:
+          # AI provider is locked to opencode-go / deepseek-v4-flash in data/config.github.json
+          # (do not change the model name — free tier is the only one this key has access to)
           OPENCODE_GO_API_KEY: ${{ secrets.OPENCODE_GO_API_KEY }}
         run: uv run horizon --hours 24
 
